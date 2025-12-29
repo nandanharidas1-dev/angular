@@ -1,0 +1,17 @@
+.custom-navbar {
+	background: linear-gradient(90deg,#071428 0%, #08293a 100%);
+	padding: 0.4rem 1rem;
+	color: #e6eef8;
+}
+.custom-container { display:flex; align-items:center; gap:12px; }
+.brand-logo { vertical-align:middle; border-radius:6px; }
+.brand-text { margin-left:10px; font-weight:600; color:#e6eef8; font-size:1.05rem; }
+.navbar-nav .nav-link { color: rgba(230,238,248,0.9); }
+.navbar-nav .nav-link:hover { color: #9fd3ff; }
+.navbar-toggler { border-color: rgba(255,255,255,0.08); }
+.form-control { max-width:220px; }
+
+@media (max-width: 768px) {
+	.brand-text { display:none; }
+	.form-control { max-width:120px; }
+}

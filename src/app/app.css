@@ -1,0 +1,17 @@
+.main-content {
+	padding: 2.5rem 1rem;
+	max-width: 1100px;
+	margin: 0 auto;
+}
+.page-body {
+	margin-top: 1.25rem;
+	min-height: 56vh;
+}
+
+/* Gentle spacing for carousel inside main */
+app-carousel { display:block; margin-bottom: 1.25rem; }
+
+@media (max-width: 720px) {
+	.main-content { padding: 1.25rem .75rem; }
+	.page-body { margin-top: 0.9rem; }
+}

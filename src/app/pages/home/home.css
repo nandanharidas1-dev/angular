@@ -1,0 +1,8 @@
+.hero { text-align: center; color: #07263b; }
+.hero .lead { color: #234a5f; font-size: 1.05rem; }
+.hero-cta .btn { min-width: 140px; }
+.features h4 { margin-bottom: 6px; }
+
+@media (max-width: 720px) {
+  .hero { padding: 1rem 0; }
+}

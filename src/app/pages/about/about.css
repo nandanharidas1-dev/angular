@@ -1,0 +1,10 @@
+#carouselExampleSlidesOnly .carousel-item img {
+  height: 35vh;       /* responsive height */
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  #carouselExampleSlidesOnly .carousel-item img {
+    height: 25vh;
+  }
+}
